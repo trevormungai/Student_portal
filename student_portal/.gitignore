@@ -1,0 +1,6 @@
+
+.venv/
+__pycache__/
+*.pycgit init
+
+db.sqlite3
